@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Navigation, Overflow & Display</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <h1>CSS Navigation, Overflow & Display Demo</h1>
+</header>
+
+<!-- ================= HORIZONTAL NAV ================= -->
+<section class="section">
+    <h2>1. Horizontal Navigation + Dropdown</h2>
+
+    <ul class="nav-horizontal">
+        <li><a href="#">Home</a></li>
+        <li class="dropdown">
+            <a href="#">Services</a>
+            <ul class="dropdown-menu">
+                <li><a href="#">Web</a></li>
+                <li><a href="#">App</a></li>
+                <li><a href="#">Design</a></li>
+            </ul>
+        </li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</section>
+
+<!-- ================= VERTICAL NAV ================= -->
+<section class="section">
+    <h2>2. Vertical Navigation</h2>
+
+    <div class="nav-vertical">
+        <a href="#">Dashboard</a>
+        <a href="#">Profile</a>
+        <a href="#">Settings</a>
+    </div>
+</section>
+
+<!-- ================= RESPONSIVE NAV ================= -->
+<section class="section">
+    <h2>3. Responsive Navigation</h2>
+
+    <input type="checkbox" id="toggle">
+    <label for="toggle" class="hamburger">☰ Menu</label>
+
+    <div class="nav-responsive">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</section>
+
+<!-- ================= OVERFLOW ================= -->
+<section class="section">
+    <h2>4. Overflow Examples</h2>
+
+    <div class="row">
+        <div class="box scroll">
+            Overflow Container<br>Scroll appears when content exceeds.
+        </div>
+
+        <div class="box hidden">
+            Overflow Text Hidden<br>Lorem ipsum dolor sit amet consectetur.
+        </div>
+
+        <div class="image-box">
+            <img src="image.jpg" alt="Image">
+        </div>
+    </div>
+
+    <div class="dropdown-scroll">
+        <button>Overflow Dropdown</button>
+        <ul class="scroll-menu">
+            <li>Item 1</li><li>Item 2</li><li>Item 3</li>
+            <li>Item 4</li><li>Item 5</li><li>Item 6</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ================= DISPLAY ================= -->
+<section class="section">
+    <h2>5. Display Properties</h2>
+
+    <div class="display-demo">
+        <span class="inline">Inline</span>
+        <span class="inline">Inline</span>
+
+        <span class="inline-block">Inline-Block</span>
+        <span class="inline-block">Inline-Block</span>
+
+        <div class="block">Block</div>
+        <div class="block">Block</div>
+    </div>
+</section>
+
+</body>
+</html>

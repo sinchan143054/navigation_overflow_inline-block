@@ -1,0 +1,172 @@
+/* GLOBAL */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.section {
+    background: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+/* HORIZONTAL NAV */
+.nav-horizontal {
+    list-style: none;
+    padding: 0;
+    background: #333;
+}
+
+.nav-horizontal li {
+    display: inline-block;
+    position: relative;
+}
+
+.nav-horizontal a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.nav-horizontal a:hover {
+    background: #555;
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background: #eee;
+    list-style: none;
+    padding: 0;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    color: black;
+    padding: 8px 12px;
+}
+
+/* VERTICAL NAV */
+.nav-vertical {
+    width: 160px;
+}
+
+.nav-vertical a {
+    display: block;
+    background: #ddd;
+    margin-bottom: 4px;
+    padding: 8px;
+    text-decoration: none;
+}
+
+/* RESPONSIVE NAV */
+.hamburger {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.nav-responsive {
+    display: none;
+}
+
+#toggle:checked + .hamburger + .nav-responsive {
+    display: block;
+}
+
+.nav-responsive a {
+    display: block;
+    padding: 5px 0;
+}
+
+/* OVERFLOW */
+.row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.box {
+    width: 200px;
+    height: 60px;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.scroll {
+    overflow: scroll;
+}
+
+.hidden {
+    overflow: hidden;
+}
+
+/* IMAGE OVERFLOW */
+.image-box {
+    width: 150px;
+    height: 100px;
+    overflow: hidden;
+    border: 1px solid black;
+}
+
+.image-box img {
+    width: 300px;
+}
+
+/* DROPDOWN OVERFLOW */
+.scroll-menu {
+    height: 60px;
+    overflow-y: scroll;
+    display: none;
+    border: 1px solid black;
+}
+
+.dropdown-scroll button:hover + .scroll-menu {
+    display: block;
+}
+
+/* DISPLAY */
+.display-demo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.inline {
+    display: inline;
+    background: #cfe2ff;
+    padding: 5px;
+}
+
+.inline-block {
+    display: inline-block;
+    width: 110px;
+    height: 40px;
+    background: #d1e7dd;
+    padding: 5px;
+}
+
+.block {
+    display: block;
+    width: 110px;
+    background: #f8d7da;
+    padding: 5px;
+}
